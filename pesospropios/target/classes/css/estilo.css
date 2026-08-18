@@ -1,0 +1,71 @@
+/* RECUADROS */
+
+.recuadro {
+    -fx-background-color: white;
+    -fx-border-color: #DDDDDD;
+    -fx-border-width: 1px;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 6px;
+    -fx-spacing: 5px;
+}
+
+
+/* TEXTOS */
+
+.titulo1 {
+    -fx-font-family: "Lucida Sans Unicode";
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo1 {
+    -fx-font-family: "Lucida Sans Unicode";
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
+}
+
+.subtitulo2 {
+    -fx-font-family: "Lucida Sans Unicode";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+.negrita {
+    -fx-font-family: "Lucida Sans Unicode";
+    -fx-font-size: 10px;
+    -fx-font-weight: bold;
+}
+
+.normal {
+    -fx-font-family: "Lucida Sans Unicode";
+    -fx-font-size: 10px;
+}
+
+.menu-texto {
+    -fx-font-family: "Lucida Sans Unicode";
+    -fx-font-size: 12px;
+    -fx-font-weight: bold;
+}
+
+
+/* MENÚ */
+
+.menu {
+    -fx-background-color: #F5F5F5;
+    -fx-border-color: #DDDDDD;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 5px;
+    -fx-spacing: 5px;
+}
+
+.menu-seleccionado {
+    -fx-background-color: #C18656;
+    -fx-background-radius: 7px;
+}
+
+.menu-seleccionado .menu-texto {
+    -fx-text-fill: white;
+}
